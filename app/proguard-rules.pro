@@ -1,0 +1,2 @@
+-keep class com.example.shellassistant.LocalLlm { *; }
+-keep class com.example.shellassistant.NativeCommandPolicy { *; }
